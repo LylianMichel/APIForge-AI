@@ -1,0 +1,38 @@
+﻿services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: apiforge-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: apiforge
+      POSTGRES_USER: apiforge
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Required}
+    ports:
+      - "127.0.0.1:15432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U apiforge -d apiforge"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: apiforge-redis
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:16379:6379"
+    volumes:
+      - redis_data:/data
+    command: redis-server --appendonly yes --aclfile /data/apiforge-users.acl
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli PING | grep -q '^NOAUTH'"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:
+  redis_data:
+

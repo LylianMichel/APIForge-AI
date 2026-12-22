@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+sources/public-apis/
+
+# Private configuration and local backups
+.env.*
+!.env.example
+*.dump
+.tunnel-client/
+backups/
+.redis/

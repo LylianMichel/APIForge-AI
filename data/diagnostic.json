@@ -1,0 +1,315 @@
+{
+  "ignoredCount": 0,
+  "duplicateGroups": 11,
+  "ignored": [],
+  "duplicates": [
+    {
+      "name": "Cat Facts",
+      "category": "Animals",
+      "entries": [
+        {
+          "id": 120,
+          "name": "Cat Facts",
+          "description": "Daily cat facts",
+          "category": "Animals",
+          "documentationUrl": "https://alexwohlbruck.github.io/cat-facts/",
+          "auth": "No",
+          "https": true,
+          "cors": "No",
+          "additionalLinks": []
+        },
+        {
+          "id": 121,
+          "name": "Cat Facts",
+          "description": "Random cat facts",
+          "category": "Animals",
+          "documentationUrl": "https://catfact.ninja/",
+          "auth": "No",
+          "https": true,
+          "cors": "Yes",
+          "additionalLinks": []
+        }
+      ]
+    },
+    {
+      "name": "Dog Facts",
+      "category": "Animals",
+      "entries": [
+        {
+          "id": 123,
+          "name": "Dog Facts",
+          "description": "Random dog facts",
+          "category": "Animals",
+          "documentationUrl": "https://dukengn.github.io/Dog-facts-API/",
+          "auth": "No",
+          "https": true,
+          "cors": "Yes",
+          "additionalLinks": []
+        },
+        {
+          "id": 124,
+          "name": "Dog Facts",
+          "description": "Random facts of Dogs",
+          "category": "Animals",
+          "documentationUrl": "https://kinduff.github.io/dog-api/",
+          "auth": "No",
+          "https": true,
+          "cors": "Yes",
+          "additionalLinks": []
+        }
+      ]
+    },
+    {
+      "name": "Non-Working Days",
+      "category": "Calendar",
+      "entries": [
+        {
+          "id": 397,
+          "name": "Non-Working Days",
+          "description": "Database of ICS files for non working days",
+          "category": "Calendar",
+          "documentationUrl": "https://github.com/gadael/icsdb",
+          "auth": "No",
+          "https": true,
+          "cors": "Unknown",
+          "additionalLinks": []
+        },
+        {
+          "id": 398,
+          "name": "Non-Working Days",
+          "description": "Simple REST API for checking working, non-working or short days for Russia, CIS, USA and other",
+          "category": "Calendar",
+          "documentationUrl": "https://isdayoff.ru",
+          "auth": "No",
+          "https": true,
+          "cors": "Yes",
+          "additionalLinks": []
+        }
+      ]
+    },
+    {
+      "name": "QR code",
+      "category": "Development",
+      "entries": [
+        {
+          "id": 803,
+          "name": "QR code",
+          "description": "Create an easy to read QR code and URL shortener",
+          "category": "Development",
+          "documentationUrl": "https://www.qrtag.net/api/",
+          "auth": "No",
+          "https": true,
+          "cors": "Yes",
+          "additionalLinks": []
+        },
+        {
+          "id": 804,
+          "name": "QR code",
+          "description": "Generate and decode / read QR code graphics",
+          "category": "Development",
+          "documentationUrl": "http://goqr.me/api/",
+          "auth": "No",
+          "https": true,
+          "cors": "Unknown",
+          "additionalLinks": []
+        }
+      ]
+    },
+    {
+      "name": "Steam",
+      "category": "Games & Comics",
+      "entries": [
+        {
+          "id": 1415,
+          "name": "Steam",
+          "description": "Steam Web API documentation",
+          "category": "Games & Comics",
+          "documentationUrl": "https://steamapi.xpaw.me/",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "No",
+          "additionalLinks": []
+        },
+        {
+          "id": 1416,
+          "name": "Steam",
+          "description": "Internal Steam Web API documentation",
+          "category": "Games & Comics",
+          "documentationUrl": "https://github.com/Revadike/InternalSteamWebAPI/wiki",
+          "auth": "No",
+          "https": true,
+          "cors": "No",
+          "additionalLinks": []
+        }
+      ]
+    },
+    {
+      "name": "Open Government, Mexico",
+      "category": "Government",
+      "entries": [
+        {
+          "id": 1667,
+          "name": "Open Government, Mexico",
+          "description": "Mexican Statistical Government Open Data",
+          "category": "Government",
+          "documentationUrl": "https://www.inegi.org.mx/datos/",
+          "auth": "No",
+          "https": true,
+          "cors": "Unknown",
+          "additionalLinks": []
+        },
+        {
+          "id": 1668,
+          "name": "Open Government, Mexico",
+          "description": "Mexico Government Open Data",
+          "category": "Government",
+          "documentationUrl": "https://datos.gob.mx/",
+          "auth": "No",
+          "https": true,
+          "cors": "Unknown",
+          "additionalLinks": []
+        }
+      ]
+    },
+    {
+      "name": "Covid-19",
+      "category": "Health",
+      "entries": [
+        {
+          "id": 1729,
+          "name": "Covid-19",
+          "description": "Covid 19 spread, infection and recovery",
+          "category": "Health",
+          "documentationUrl": "https://covid19api.com/",
+          "auth": "No",
+          "https": true,
+          "cors": "Yes",
+          "additionalLinks": []
+        },
+        {
+          "id": 1730,
+          "name": "Covid-19",
+          "description": "Covid 19 cases, deaths and recovery per country",
+          "category": "Health",
+          "documentationUrl": "https://github.com/M-Media-Group/Covid-19-API",
+          "auth": "No",
+          "https": true,
+          "cors": "Yes",
+          "additionalLinks": []
+        }
+      ]
+    },
+    {
+      "name": "SpaceX",
+      "category": "Science & Math",
+      "entries": [
+        {
+          "id": 2265,
+          "name": "SpaceX",
+          "description": "Company, vehicle, launchpad and launch data",
+          "category": "Science & Math",
+          "documentationUrl": "https://github.com/r-spacex/SpaceX-API",
+          "auth": "No",
+          "https": true,
+          "cors": "No",
+          "additionalLinks": []
+        },
+        {
+          "id": 2266,
+          "name": "SpaceX",
+          "description": "GraphQL, Company, Ships, launchpad and launch data",
+          "category": "Science & Math",
+          "documentationUrl": "https://api.spacex.land/graphql/",
+          "auth": "No",
+          "https": true,
+          "cors": "Unknown",
+          "additionalLinks": []
+        }
+      ]
+    },
+    {
+      "name": "Transport for Switzerland",
+      "category": "Transportation",
+      "entries": [
+        {
+          "id": 2732,
+          "name": "Transport for Switzerland",
+          "description": "Official Swiss Public Transport Open Data",
+          "category": "Transportation",
+          "documentationUrl": "https://opentransportdata.swiss/en/",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "Unknown",
+          "additionalLinks": []
+        },
+        {
+          "id": 2733,
+          "name": "Transport for Switzerland",
+          "description": "Swiss public transport API",
+          "category": "Transportation",
+          "documentationUrl": "https://transport.opendata.ch/",
+          "auth": "No",
+          "https": true,
+          "cors": "Unknown",
+          "additionalLinks": []
+        }
+      ]
+    },
+    {
+      "name": "Transport for The Netherlands",
+      "category": "Transportation",
+      "entries": [
+        {
+          "id": 2734,
+          "name": "Transport for The Netherlands",
+          "description": "NS, only trains",
+          "category": "Transportation",
+          "documentationUrl": "http://www.ns.nl/reisinformatie/ns-api",
+          "auth": "apiKey",
+          "https": false,
+          "cors": "Unknown",
+          "additionalLinks": []
+        },
+        {
+          "id": 2735,
+          "name": "Transport for The Netherlands",
+          "description": "OVAPI, country-wide public transport",
+          "category": "Transportation",
+          "documentationUrl": "https://github.com/skywave/KV78Turbo-OVAPI/wiki",
+          "auth": "No",
+          "https": true,
+          "cors": "Unknown",
+          "additionalLinks": []
+        }
+      ]
+    },
+    {
+      "name": "SWAPI",
+      "category": "Video",
+      "entries": [
+        {
+          "id": 2842,
+          "name": "SWAPI",
+          "description": "All the Star Wars data you've ever wanted",
+          "category": "Video",
+          "documentationUrl": "https://swapi.dev/",
+          "auth": "No",
+          "https": true,
+          "cors": "Yes",
+          "additionalLinks": []
+        },
+        {
+          "id": 2843,
+          "name": "SWAPI",
+          "description": "All things Star Wars",
+          "category": "Video",
+          "documentationUrl": "https://www.swapi.tech",
+          "auth": "No",
+          "https": true,
+          "cors": "Yes",
+          "additionalLinks": []
+        }
+      ]
+    }
+  ]
+}

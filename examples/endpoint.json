@@ -1,0 +1,8 @@
+{
+  "uid": "10442fadaaea5597f8b668fa9ccf1cfb88ef99de40f31f26acb6b1d434be1057",
+  "name": "Liste des régions",
+  "url": "https://pokeapi.co/api/v2/region?limit=20",
+  "parameters": {
+    "limit": {"type": "number", "min": 1, "max": 50}
+  }
+}
